@@ -4,6 +4,7 @@ import useAxios from '../../../hooks/useAxios.jsx';
 import useAuthStore from '../../../store/authStore';
 import DefaultAuth from 'layouts/auth/Default';
 import illustration from 'assets/img/auth/auth.png';
+import { useToast } from '@chakra-ui/react';
 
 function SignIn() {
   const navigate = useNavigate();
@@ -15,6 +16,7 @@ function SignIn() {
   const [showPassword, setShowPassword] = useState(false);
   const [apiErrorDetails, setApiErrorDetails] = useState('');
   const { post, loading } = useAxios();
+    const toast = useToast()
 
   const styles = useMemo(
     () => ({
@@ -145,6 +147,26 @@ function SignIn() {
 
     try {
       const res = await post('/auth/login', { email, password, roomCode: "C703" });
+      console.log(res.user.role)
+      if(res.user.role!=="admin"){
+        console.log('not a,fom')
+        toast({
+          title: 'Access Denied.',
+          description: "You are not Allowed .",
+          status: 'error',
+          duration: 9000,
+          isClosable: true,
+        })
+        return 
+      }
+       toast({
+          title: 'Logged In.',
+          description: "Logged In SucessFully .",
+          status: 'success',
+          duration: 9000,
+          isClosable: true,
+        })
+
       login({ ...res.user, _id: res.user.id }, res.token);
       navigate('/admin/activity', { replace: true });
     } catch (err) {
