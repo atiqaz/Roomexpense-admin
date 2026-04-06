@@ -1,237 +1,271 @@
-/* eslint-disable */
-/*!
-  _   _  ___  ____  ___ ________  _   _   _   _ ___   
- | | | |/ _ \|  _ \|_ _|__  / _ \| \ | | | | | |_ _| 
- | |_| | | | | |_) || |  / / | | |  \| | | | | || | 
- |  _  | |_| |  _ < | | / /| |_| | |\  | | |_| || |
- |_| |_|\___/|_| \_\___/____\___/|_| \_|  \___/|___|
-                                                                                                                                                                                                                                                                                                                                       
-=========================================================
-* Horizon UI - v1.1.0
-=========================================================
-
-* Product Page: https://www.horizon-ui.com/
-* Copyright 2023 Horizon UI (https://www.horizon-ui.com/)
-
-* Designed and Coded by Simmmple
-
-=========================================================
-
-* The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-*/
-
-import React from "react";
-import { NavLink } from "react-router-dom";
-// Chakra imports
-import {
-  Box,
-  Button,
-  Checkbox,
-  Flex,
-  FormControl,
-  FormLabel,
-  Heading,
-  Icon,
-  Input,
-  InputGroup,
-  InputRightElement,
-  Text,
-  useColorModeValue,
-} from "@chakra-ui/react";
-// Custom components
-import { HSeparator } from "components/separator/Separator";
-import DefaultAuth from "layouts/auth/Default";
-// Assets
-import illustration from "assets/img/auth/auth.png";
-import { FcGoogle } from "react-icons/fc";
-import { MdOutlineRemoveRedEye } from "react-icons/md";
-import { RiEyeCloseLine } from "react-icons/ri";
+import React, { useMemo, useState } from 'react';
+import { NavLink, useNavigate } from 'react-router-dom';
+import useAxios from '../../../hooks/useAxios.jsx';
+import useAuthStore from '../../../store/authStore';
+import DefaultAuth from 'layouts/auth/Default';
+import illustration from 'assets/img/auth/auth.png';
 
 function SignIn() {
-  // Chakra color mode
-  const textColor = useColorModeValue("navy.700", "white");
-  const textColorSecondary = "gray.400";
-  const textColorDetails = useColorModeValue("navy.700", "secondaryGray.600");
-  const textColorBrand = useColorModeValue("brand.500", "white");
-  const brandStars = useColorModeValue("brand.500", "brand.400");
-  const googleBg = useColorModeValue("secondaryGray.300", "whiteAlpha.200");
-  const googleText = useColorModeValue("navy.700", "white");
-  const googleHover = useColorModeValue(
-    { bg: "gray.200" },
-    { bg: "whiteAlpha.300" }
+  const navigate = useNavigate();
+  const login = useAuthStore((state) => state.login);
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [roomCode, setRoomCode] = useState('');
+  const [error, setError] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
+  const [apiErrorDetails, setApiErrorDetails] = useState('');
+  const { post, loading } = useAxios();
+
+  const styles = useMemo(
+    () => ({
+      title: {
+        color: '#1b2559',
+        fontSize: '36px',
+        fontWeight: 700,
+        margin: 0,
+      },
+      subtitle: {
+        color: '#718096',
+        fontSize: '16px',
+        margin: '10px 0 36px',
+      },
+      card: {
+        width: '100%',
+        maxWidth: '420px',
+        display: 'flex',
+        flexDirection: 'column',
+      },
+      label: {
+        display: 'block',
+        marginBottom: '8px',
+        fontSize: '14px',
+        fontWeight: 600,
+        color: '#1b2559',
+      },
+      star: {
+        color: '#422afb',
+        marginLeft: '4px',
+      },
+      input: {
+        width: '100%',
+        height: '50px',
+        borderRadius: '16px',
+        border: '1px solid #e2e8f0',
+        padding: '0 16px',
+        fontSize: '14px',
+        fontWeight: 500,
+        outline: 'none',
+        boxSizing: 'border-box',
+        marginBottom: '24px',
+        background: '#ffffff',
+      },
+      passwordWrap: {
+        position: 'relative',
+        marginBottom: '24px',
+      },
+      passwordInput: {
+        width: '100%',
+        height: '50px',
+        borderRadius: '16px',
+        border: '1px solid #e2e8f0',
+        padding: '0 50px 0 16px',
+        fontSize: '14px',
+        fontWeight: 500,
+        outline: 'none',
+        boxSizing: 'border-box',
+        background: '#ffffff',
+      },
+      eyeButton: {
+        position: 'absolute',
+        top: '50%',
+        right: '14px',
+        transform: 'translateY(-50%)',
+        border: 'none',
+        background: 'transparent',
+        cursor: 'pointer',
+        color: '#718096',
+        fontSize: '13px',
+        fontWeight: 600,
+      },
+      error: {
+        color: '#e53e3e',
+        fontSize: '14px',
+        marginBottom: '12px',
+      },
+      errorBox: {
+        color: '#742a2a',
+        background: '#fff5f5',
+        border: '1px solid #feb2b2',
+        borderRadius: '12px',
+        padding: '12px',
+        fontSize: '12px',
+        marginBottom: '16px',
+        whiteSpace: 'pre-wrap',
+        wordBreak: 'break-word',
+      },
+      button: {
+        width: '100%',
+        height: '50px',
+        borderRadius: '16px',
+        border: 'none',
+        background: loading ? '#90cdf4' : '#422afb',
+        color: '#ffffff',
+        fontSize: '14px',
+        fontWeight: 700,
+        cursor: loading ? 'not-allowed' : 'pointer',
+        marginBottom: '24px',
+      },
+      footer: {
+        color: '#2d3748',
+        fontSize: '14px',
+      },
+      link: {
+        color: '#422afb',
+        fontWeight: 600,
+        marginLeft: '5px',
+        textDecoration: 'none',
+      },
+    }),
+    [loading]
   );
-  const googleActive = useColorModeValue(
-    { bg: "secondaryGray.300" },
-    { bg: "whiteAlpha.200" }
-  );
-  const [show, setShow] = React.useState(false);
-  const handleClick = () => setShow(!show);
+
+  const handleLogin = async () => {
+    if (loading) {
+      return;
+    }
+
+    if (!email || !password) {
+      setError('All fields are required');
+      setApiErrorDetails('');
+      return;
+    }
+
+    setError('');
+    setApiErrorDetails('');
+
+    try {
+      const res = await post('/auth/login', { email, password, roomCode: "C703" });
+      login({ ...res.user, _id: res.user.id }, res.token);
+      navigate('/admin/activity', { replace: true });
+    } catch (err) {
+      const status = err.response?.status;
+      const responseData = err.response?.data;
+      const responseHeaders = err.response?.headers;
+      const requestPayload = { email, roomCode, password };
+
+      console.error('Login API error details:', {
+        status,
+        data: responseData,
+        headers: responseHeaders,
+        requestPayload,
+      });
+
+      setError(`Request failed with status ${status || 'unknown'}`);
+      setApiErrorDetails(responseData.error ||
+        JSON.stringify(
+          {
+            status,
+            data: responseData,
+            headers: responseHeaders,
+            requestPayload,
+          },
+          null,
+          2
+        )
+      );
+    }
+  };
+
+  const handleEnterPress = (event) => {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      handleLogin();
+    }
+  };
+
   return (
     <DefaultAuth illustrationBackground={illustration} image={illustration}>
-      <Flex
-        maxW={{ base: "100%", md: "max-content" }}
-        w='100%'
-        mx={{ base: "auto", lg: "0px" }}
-        me='auto'
-        h='100%'
-        alignItems='start'
-        justifyContent='center'
-        mb={{ base: "30px", md: "60px" }}
-        px={{ base: "25px", md: "0px" }}
-        mt={{ base: "40px", md: "14vh" }}
-        flexDirection='column'>
-        <Box me='auto'>
-          <Heading color={textColor} fontSize='36px' mb='10px'>
-            Sign In
-          </Heading>
-          <Text
-            mb='36px'
-            ms='4px'
-            color={textColorSecondary}
-            fontWeight='400'
-            fontSize='md'>
-            Enter your email and password to sign in!
-          </Text>
-        </Box>
-        <Flex
-          zIndex='2'
-          direction='column'
-          w={{ base: "100%", md: "420px" }}
-          maxW='100%'
-          background='transparent'
-          borderRadius='15px'
-          mx={{ base: "auto", lg: "unset" }}
-          me='auto'
-          mb={{ base: "20px", md: "auto" }}>
-          <Button
-            fontSize='sm'
-            me='0px'
-            mb='26px'
-            py='15px'
-            h='50px'
-            borderRadius='16px'
-            bg={googleBg}
-            color={googleText}
-            fontWeight='500'
-            _hover={googleHover}
-            _active={googleActive}
-            _focus={googleActive}>
-            <Icon as={FcGoogle} w='20px' h='20px' me='10px' />
-            Sign in with Google
-          </Button>
-          <Flex align='center' mb='25px'>
-            <HSeparator />
-            <Text color='gray.400' mx='14px'>
-              or
-            </Text>
-            <HSeparator />
-          </Flex>
-          <FormControl>
-            <FormLabel
-              display='flex'
-              ms='4px'
-              fontSize='sm'
-              fontWeight='500'
-              color={textColor}
-              mb='8px'>
-              Email<Text color={brandStars}>*</Text>
-            </FormLabel>
-            <Input
-              isRequired={true}
-              variant='auth'
-              fontSize='sm'
-              ms={{ base: "0px", md: "0px" }}
-              type='email'
-              placeholder='mail@simmmple.com'
-              mb='24px'
-              fontWeight='500'
-              size='lg'
+      <div
+        style={{
+          maxWidth: '420px',
+          width: '100%',
+          marginTop: '14vh',
+          marginBottom: '60px',
+          padding: '0 25px',
+          boxSizing: 'border-box',
+        }}>
+        <div>
+          <h1 style={styles.title}>Sign In</h1>
+          <p style={styles.subtitle}>Enter your credentials to sign in.</p>
+        </div>
+
+        <div style={styles.card}>
+          {/* <label style={styles.label} htmlFor='roomCode'>
+            Room Code<span style={styles.star}>*</span>
+          </label>
+          <input
+            id='roomCode'
+            style={styles.input}
+            type='text'
+            placeholder='Enter room code'
+            value={roomCode}
+            onChange={(event) => setRoomCode(event.target.value)}
+            onKeyDown={handleEnterPress}
+          /> */}
+
+          <label style={styles.label} htmlFor='email'>
+            Email<span style={styles.star}>*</span>
+          </label>
+          <input
+            id='email'
+            style={styles.input}
+            type='email'
+            placeholder='mail@example.com'
+            value={email}
+            onChange={(event) => setEmail(event.target.value)}
+            onKeyDown={handleEnterPress}
+          />
+
+          <label style={styles.label} htmlFor='password'>
+            Password<span style={styles.star}>*</span>
+          </label>
+          <div style={styles.passwordWrap}>
+            <input
+              id='password'
+              style={styles.passwordInput}
+              type={showPassword ? 'text' : 'password'}
+              placeholder='Min. 4characters'
+              value={password}
+              onChange={(event) => setPassword(event.target.value)}
+              onKeyDown={handleEnterPress}
             />
-            <FormLabel
-              ms='4px'
-              fontSize='sm'
-              fontWeight='500'
-              color={textColor}
-              display='flex'>
-              Password<Text color={brandStars}>*</Text>
-            </FormLabel>
-            <InputGroup size='md'>
-              <Input
-                isRequired={true}
-                fontSize='sm'
-                placeholder='Min. 8 characters'
-                mb='24px'
-                size='lg'
-                type={show ? "text" : "password"}
-                variant='auth'
-              />
-              <InputRightElement display='flex' alignItems='center' mt='4px'>
-                <Icon
-                  color={textColorSecondary}
-                  _hover={{ cursor: "pointer" }}
-                  as={show ? RiEyeCloseLine : MdOutlineRemoveRedEye}
-                  onClick={handleClick}
-                />
-              </InputRightElement>
-            </InputGroup>
-            <Flex justifyContent='space-between' align='center' mb='24px'>
-              <FormControl display='flex' alignItems='center'>
-                <Checkbox
-                  id='remember-login'
-                  colorScheme='brandScheme'
-                  me='10px'
-                />
-                <FormLabel
-                  htmlFor='remember-login'
-                  mb='0'
-                  fontWeight='normal'
-                  color={textColor}
-                  fontSize='sm'>
-                  Keep me logged in
-                </FormLabel>
-              </FormControl>
-              <NavLink to='/auth/forgot-password'>
-                <Text
-                  color={textColorBrand}
-                  fontSize='sm'
-                  w='124px'
-                  fontWeight='500'>
-                  Forgot password?
-                </Text>
-              </NavLink>
-            </Flex>
-            <Button
-              fontSize='sm'
-              variant='brand'
-              fontWeight='500'
-              w='100%'
-              h='50'
-              mb='24px'>
-              Sign In
-            </Button>
-          </FormControl>
-          <Flex
-            flexDirection='column'
-            justifyContent='center'
-            alignItems='start'
-            maxW='100%'
-            mt='0px'>
-            <Text color={textColorDetails} fontWeight='400' fontSize='14px'>
-              Not registered yet?
-              <NavLink to='/auth/sign-up'>
-                <Text
-                  color={textColorBrand}
-                  as='span'
-                  ms='5px'
-                  fontWeight='500'>
-                  Create an Account
-                </Text>
-              </NavLink>
-            </Text>
-          </Flex>
-        </Flex>
-      </Flex>
+            <button
+              type='button'
+              style={styles.eyeButton}
+              onClick={() => setShowPassword((prev) => !prev)}>
+              {showPassword ? 'Hide' : 'Show'}
+            </button>
+          </div>
+
+          {error ? <div style={styles.error}>{error}</div> : null}
+          {apiErrorDetails ? <pre style={styles.errorBox}>{apiErrorDetails}</pre> : null}
+
+          <button
+            type='button'
+            style={styles.button}
+            onClick={handleLogin}
+            disabled={loading}>
+            {loading ? 'Signing In...' : 'Sign In'}
+          </button>
+
+          <div style={styles.footer}>
+            Not registered yet?
+            <NavLink to='/auth/sign-up' style={styles.link}>
+              Create an Account
+            </NavLink>
+          </div>
+        </div>
+      </div>
     </DefaultAuth>
   );
 }

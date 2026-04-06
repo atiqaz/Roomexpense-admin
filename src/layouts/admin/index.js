@@ -133,7 +133,7 @@ export default function Dashboard(props) {
             transitionProperty="top, bottom, width"
             transitionTimingFunction="linear, linear, ease"
           >
-            <Portal>
+            {/* <Portal>
               <Box>
                 <Navbar
                   onOpen={onOpen}
@@ -145,7 +145,7 @@ export default function Dashboard(props) {
                   {...rest}
                 />
               </Box>
-            </Portal>
+            </Portal> */}
 
             {getRoute() ? (
               <Box

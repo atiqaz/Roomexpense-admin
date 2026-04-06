@@ -19,6 +19,8 @@ import RTL from 'views/admin/rtl';
 
 // Auth Imports
 import SignInCentered from 'views/auth/signIn';
+import Users from 'views/Users';
+import { FaUserAlt, FaUsers, FaUserSecret } from 'react-icons/fa';
 
 const routes = [
   // {
@@ -30,6 +32,13 @@ const routes = [
   // }, 
   
   {
+    name: 'Users',
+    layout: '/admin',
+    path: '/Users',
+    icon: <Icon as={FaUsers} width="20px" height="20px" color="inherit" />,
+    component: <Users />,
+  },
+   {
     name: 'App Activity',
     layout: '/admin',
     path: '/activity',

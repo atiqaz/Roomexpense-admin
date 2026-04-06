@@ -202,7 +202,7 @@ export default function HeaderLinks(props) {
                 See Documentation
               </Button>
             </Link>
-            <Link
+            {/* <Link
               w="100%"
               href="https://github.com/horizon-ui/horizon-ui-chakra-ts"
             >
@@ -215,7 +215,7 @@ export default function HeaderLinks(props) {
               >
                 Try Horizon Free
               </Button>
-            </Link>
+            </Link> */}
           </Flex>
         </MenuList>
       </Menu>

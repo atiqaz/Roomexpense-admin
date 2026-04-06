@@ -13,7 +13,13 @@ export function SidebarBrand() {
 
   return (
     <Flex align='center' direction='column'>
-      <HorizonLogo h='26px' w='175px' my='32px' color={logoColor} />
+      {/* <HorizonLogo h='26px' w='175px' my='32px' color={logoColor} /> */}
+      <p style={{
+        color: 'Green',
+        fontWeight: 'bold',
+        fontSize: '20px',
+        marginBottom: "30px"
+      }}>Room Expense</p>
       <HSeparator mb='20px' />
     </Flex>
   );
