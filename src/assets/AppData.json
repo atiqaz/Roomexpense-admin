@@ -1,0 +1,2527 @@
+[
+    {
+        "lastTimeUsed": 1775220145365,
+        "totalTime": 43558241,
+        "packageName": "com.questpay"
+    },
+    {
+        "lastTimeUsed": 1775363732251,
+        "totalTime": 25614776,
+        "packageName": "com.questpay"
+    },
+    {
+        "lastTimeUsed": 1775359759214,
+        "totalTime": 20963748,
+        "packageName": "com.questpay.merchant"
+    },
+    {
+        "lastTimeUsed": 1775450125740,
+        "totalTime": 2226156,
+        "packageName": "com.questpay.merchant"
+    },
+    {
+        "lastTimeUsed": 1775452473342,
+        "totalTime": 2018527,
+        "packageName": "com.questpay"
+    },
+    {
+        "lastTimeUsed": 1775175751687,
+        "totalTime": 1173379,
+        "packageName": "com.nutrisearch.apps"
+    },
+    {
+        "lastTimeUsed": 1775305531727,
+        "totalTime": 963644,
+        "packageName": "com.nutrisearch.apps"
+    },
+    {
+        "lastTimeUsed": 1775363165395,
+        "totalTime": 324730,
+        "packageName": "com.google.android.apps.nexuslauncher"
+    },
+    {
+        "lastTimeUsed": 1775182232625,
+        "totalTime": 271600,
+        "packageName": "com.google.android.contacts"
+    },
+    {
+        "lastTimeUsed": 1775449832027,
+        "totalTime": 144258,
+        "packageName": "com.google.android.apps.nexuslauncher"
+    },
+    {
+        "lastTimeUsed": 1775341544193,
+        "totalTime": 111976,
+        "packageName": "com.google.android.documentsui"
+    },
+    {
+        "lastTimeUsed": 1775206046264,
+        "totalTime": 94298,
+        "packageName": "com.android.chrome"
+    },
+    {
+        "lastTimeUsed": 1775207360330,
+        "totalTime": 71160,
+        "packageName": "com.google.android.apps.nexuslauncher"
+    },
+    {
+        "lastTimeUsed": 1775362208436,
+        "totalTime": 55162,
+        "packageName": "com.google.android.contacts"
+    },
+    {
+        "lastTimeUsed": 1775452523689,
+        "totalTime": 47028,
+        "packageName": "com.roomexpense"
+    },
+    {
+        "lastTimeUsed": 1775363732199,
+        "totalTime": 30829,
+        "packageName": "com.android.chrome"
+    },
+    {
+        "lastTimeUsed": 1775334351381,
+        "totalTime": 29550,
+        "packageName": "com.google.android.photopicker"
+    },
+    {
+        "lastTimeUsed": 1775448688032,
+        "totalTime": 20296,
+        "packageName": "com.android.chrome"
+    },
+    {
+        "lastTimeUsed": 1775328579892,
+        "totalTime": 9631,
+        "packageName": "com.roomexpense"
+    },
+    {
+        "lastTimeUsed": 1775181658848,
+        "totalTime": 7971,
+        "packageName": "com.google.android.permissioncontroller"
+    },
+    {
+        "lastTimeUsed": 1775181270331,
+        "totalTime": 7883,
+        "packageName": "com.android.settings"
+    },
+    {
+        "lastTimeUsed": 1775450515446,
+        "totalTime": 7294,
+        "packageName": "com.android.intentresolver"
+    },
+    {
+        "lastTimeUsed": 1775328568645,
+        "totalTime": 6406,
+        "packageName": "com.google.android.apps.photos"
+    },
+    {
+        "lastTimeUsed": 1775352650674,
+        "totalTime": 5787,
+        "packageName": "com.android.intentresolver"
+    },
+    {
+        "lastTimeUsed": 1775327974641,
+        "totalTime": 4585,
+        "packageName": "com.google.android.permissioncontroller"
+    },
+    {
+        "lastTimeUsed": 1775449241361,
+        "totalTime": 4492,
+        "packageName": "com.google.android.photopicker"
+    },
+    {
+        "lastTimeUsed": 1775181586804,
+        "totalTime": 3808,
+        "packageName": "com.android.intentresolver"
+    },
+    {
+        "lastTimeUsed": 1775327891714,
+        "totalTime": 2728,
+        "packageName": "com.android.settings"
+    },
+    {
+        "lastTimeUsed": 1775452523684,
+        "totalTime": 642,
+        "packageName": "com.google.android.permissioncontroller"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.networkstack.tethering"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.ext.services"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.telephony"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.googlequicksearchbox"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.cellbroadcastservice"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.media"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.downloads"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.messaging"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.providers.media.module"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.safetyhub"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.adservices.api"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.marvin.talkback"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "android"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.mtp"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.ons"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.stk"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.deskclock"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.as"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.bluetooth"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.settings"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.printspooler"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.as.oss"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.se"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.wellbeing"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.dialer"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.webview"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.networkstack"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.rkpdapp"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.server.telecom"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.keychain"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.roomexpense"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.gms"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.tts"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.localtransport"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.contactkeys"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.photos"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.documentsui"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.accessibility.switchaccess"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.emulator.multidisplay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.partnerbookmarks"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.healthconnect.controller"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.settings.intelligence"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.wallpaper"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.phone"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.blockednumber"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.userdictionary"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.location.fused"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.traceur"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.cellbroadcastreceiver"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.contacts"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.inputmethod.latin"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.networkstack.tethering"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.cts.priv.ctsshim"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.corner"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.ext.services"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.double"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.telephony"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.googlequicksearchbox"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.cellbroadcastservice"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.media"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.onetimeinitializer"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.ext.shared"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.virtualmachine.res"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.wallpapercropper"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.federatedcompute"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.managedprovisioning.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.carrierconfig.auto_generated_rro_vendor__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.server.deviceconfig.resources"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_3_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_4_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_fold"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.telephony.auto_generated_characteristics_rro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.simappdialog.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.externalstorage"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.htmlviewer"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.companiondevicemanager"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.downloads"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.largescreenconfig"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.health.connect.backuprestore"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.messaging"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.soundpicker"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.marvin.talkbackoverlay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.configupdater"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_3a_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_6_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_7_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_8_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_9_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.providers.media.module"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_3a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_4a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_6a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_7a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_8a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_9a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.googlewebview"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.safetyhub"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.plugin.globalactions.wallet"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.downloads.ui"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.hotspot2.osulogin"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.pacprocessor"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.simappdialog"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.adservices.api"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.hole"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.tall"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.certinstaller"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.carrierconfig"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.marvin.talkback"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.systemui.navbar.threebutton"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "android"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.ranchu.commonoverlay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.sdksandbox"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.egg"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.mtp"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.ons"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.stk"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.backupconfirm"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.auto_generated_rro_vendor__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.deskclock"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.systemui.navbar.twobutton"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.as"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.accessibility.accessibilitymenu"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_3"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_4"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_5"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_6"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_7"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_8"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_9"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.emulator.radio.config"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.bluetooth"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.settings"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.sharedstoragebackup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.printspooler"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.connectivity.resources.goldfish.overlay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.dreams.basic"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.networkstack.tethering.emulator"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.settings.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.as.oss"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.se"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.traceur.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.wellbeing"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_9_pro_fold"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.dialer"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.bips"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_3"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_4"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_5"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_6"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_7"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_8"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_9"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.captiveportallogin"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "android.auto_generated_characteristics_rro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.appsearch.apk"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.musicfx"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.docs"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.modulemetadata"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.emu01"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.avatarpicker"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.markup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.webview"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.networkstack"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.rkpdapp"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.server.telecom"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.keychain"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.server.telecom.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.phone.auto_generated_characteristics_rro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.googleconfig"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.bips.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.packageinstaller"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.customization.pixel"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.gms"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.gsf"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.tag"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.tts"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.permissioncontroller"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.googlesdksetup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.calllogbackup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.partnersetup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.cameraextensions"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.localtransport"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.carrierdefaultapp"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.credentialmanager"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.theme.font.notoserifsource"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.safetycenter.resources"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.waterfall"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.systemui.navbar.transparent"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.contactkeys"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.connectivity.resources"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.contacts.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.feedback"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.printservice.recommendation"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.managedprovisioning"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.soundpicker"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_3a_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_6_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_7_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_8_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_9_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.accessibility.switchaccess"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.mainline.telemetry"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.carrierconfig.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.jeminisnacks.app"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.emulator.multidisplay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.devicediagnostics.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.devicediagnostics"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.largescreensettingsprovider"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.partnerbookmarks"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.role.notes.enabled"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.wallpaper.livepicker"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.telephony.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.phone.auto_generated_rro_vendor__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.mainline.adservices"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_9_pro_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.healthconnect.controller"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.gms.supervision"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_2_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_3_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_4_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_fold"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.storagemanager"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.bookmarkprovider"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.pixelconfigcommon"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_3a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_4a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_6a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_7a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_8a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_9a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.settings.intelligence"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.uwb.resources"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.cts.ctsshim"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.wifi.resources"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.wifi.dialog"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.telephony.satellite"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.wallpaper"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.vpndialogs"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.wallpaper"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.phone"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.wallpaperbackup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.blockednumber"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.settings.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.userdictionary"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_9_pro_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.companiondevicemanager.auto_generated_characteristics_rro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.systemui.navbar.gestural"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.location.fused"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.ondevicepersonalization.services"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.bluetoothmidiservice"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.uwb.resources.goldfish.overlay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.traceur"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.storagemanager.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.cellbroadcastreceiver"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.phone.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_9_pro_fold"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "android.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.contacts"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.inputmethod.latin"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "android.auto_generated_rro_vendor__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.restore"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.networkstack.tethering"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.cts.priv.ctsshim"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.corner"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.ext.services"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.double"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.telephony"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.googlequicksearchbox"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.cellbroadcastservice"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.media"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.onetimeinitializer"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.ext.shared"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.virtualmachine.res"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.wallpapercropper"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.federatedcompute"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.managedprovisioning.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.carrierconfig.auto_generated_rro_vendor__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.server.deviceconfig.resources"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_3_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_4_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_fold"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.telephony.auto_generated_characteristics_rro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.simappdialog.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.externalstorage"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.htmlviewer"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.companiondevicemanager"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.downloads"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.largescreenconfig"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.health.connect.backuprestore"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.messaging"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.soundpicker"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.marvin.talkbackoverlay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.configupdater"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_3a_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_6_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_7_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_8_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_9_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.providers.media.module"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_3a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_4a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_6a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_7a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_8a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_9a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.googlewebview"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.plugin.globalactions.wallet"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.downloads.ui"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.hotspot2.osulogin"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.pacprocessor"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.simappdialog"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.adservices.api"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.hole"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.tall"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.certinstaller"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.carrierconfig"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.marvin.talkback"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.systemui.navbar.threebutton"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "android"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.ranchu.commonoverlay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.sdksandbox"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.egg"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.mtp"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.ons"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.stk"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.backupconfirm"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.auto_generated_rro_vendor__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.deskclock"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.systemui.navbar.twobutton"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.as"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.accessibility.accessibilitymenu"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_3"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_4"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_5"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_6"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_7"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_8"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_9"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.emulator.radio.config"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.bluetooth"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.settings"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.sharedstoragebackup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.printspooler"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.connectivity.resources.goldfish.overlay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.dreams.basic"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.networkstack.tethering.emulator"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.settings.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.as.oss"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.se"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.traceur.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.wellbeing"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_9_pro_fold"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.dialer"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.bips"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_3"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_4"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_5"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_6"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_7"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_8"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_9"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.captiveportallogin"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "android.auto_generated_characteristics_rro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.appsearch.apk"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.musicfx"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.modulemetadata"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.emu01"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.avatarpicker"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.markup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.webview"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.networkstack"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.rkpdapp"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.server.telecom"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.keychain"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.server.telecom.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.phone.auto_generated_characteristics_rro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.googleconfig"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.bips.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.packageinstaller"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.customization.pixel"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.gms"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.gsf"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.tag"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.tts"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.permissioncontroller"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.googlesdksetup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.calllogbackup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.partnersetup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.cameraextensions"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.localtransport"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.carrierdefaultapp"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.credentialmanager"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.theme.font.notoserifsource"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.safetycenter.resources"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.display.cutout.emulation.waterfall"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.systemui.navbar.transparent"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.contactkeys"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.connectivity.resources"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.contacts.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.feedback"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.printservice.recommendation"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.photos"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.managedprovisioning"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.soundpicker"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_3a_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_6_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_7_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_8_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_9_pro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.accessibility.switchaccess"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.mainline.telemetry"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.carrierconfig.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.emulator.multidisplay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.devicediagnostics.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.devicediagnostics"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.largescreensettingsprovider"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.partnerbookmarks"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.role.notes.enabled"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.wallpaper.livepicker"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.telephony.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.phone.auto_generated_rro_vendor__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.mainline.adservices"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_9_pro_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.healthconnect.controller"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.gms.supervision"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_2_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_3_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_4_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.emulation.pixel_fold"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.storagemanager"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.bookmarkprovider"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.overlay.pixelconfigcommon"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.settings"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_3a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_4a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_6a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_7a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_8a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_9a"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.settings.intelligence"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.uwb.resources"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.cts.ctsshim"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.wifi.resources"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.wifi.dialog"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.telephony.satellite"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.wallpaper"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.vpndialogs"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.wallpaper"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.phone"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.wallpaperbackup"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.blockednumber"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.settings.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.userdictionary"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_9_pro_xl"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.companiondevicemanager.auto_generated_characteristics_rro"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.internal.systemui.navbar.gestural"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.location.fused"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.ondevicepersonalization.services"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.bluetoothmidiservice"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.uwb.resources.goldfish.overlay"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.traceur"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.storagemanager.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.phone.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.systemui.emulation.pixel_9_pro_fold"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "android.auto_generated_rro_product__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.android.providers.contacts"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.inputmethod.latin"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "android.auto_generated_rro_vendor__"
+    },
+    {
+        "lastTimeUsed": 0,
+        "totalTime": 0,
+        "packageName": "com.google.android.apps.restore"
+    }
+]

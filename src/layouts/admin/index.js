@@ -92,7 +92,11 @@ export default function Dashboard(props) {
     return routes.map((route, key) => {
       if (route.layout === '/admin') {
         return (
-          <Route path={`${route.path}`} element={route.component} key={key} />
+          <Route
+            path={route.path.replace(/^\//, "")}
+            element={route.component}
+            key={key}
+          />
         );
       }
       if (route.collapse) {
@@ -155,7 +159,7 @@ export default function Dashboard(props) {
                   {getRoutes(routes)}
                   <Route
                     path="/"
-                    element={<Navigate to="/admin/default" replace />}
+                    element={<Navigate to="/admin/activity" replace />}
                   />
                 </Routes>
               </Box>
